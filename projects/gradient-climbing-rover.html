@@ -2,56 +2,83 @@
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Autonomous Gradient-Climbing Ground Vehicle With Obstacle Avoidance — Likhit R. Shetteppanavar</title>
+<meta name="description" content="Autonomous Gradient-Climbing Ground Vehicle With Obstacle Avoidance — Likhit R. Shetteppanavar">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 </head><body><div class="topbar"><div class="topbar-inner">
-<a class="home" href="../index.html">LIKHIT R. SHETTEPPANAVAR <span>// PORTFOLIO</span></a>
-<div class="tb-tag">AEROSPACE ENGINEERING <b>·</b> UAV SYSTEMS <b>·</b> RVCE</div>
+<a class="home" href="../index.html">LIKHIT R. SHETTEPPANAVAR <span>· Project Field Notes</span></a>
+<div class="tb-tag">Undergraduate Aerospace Engineering, RVCE</div>
 </div></div>
 <div class="wrap">
 <section class="p-hero" style="border-top:none;">
-  <p class="p-breadcrumb"><a href="../index.html">← Project Index</a> &nbsp;/&nbsp; Embedded Systems & Ground Robotics</p>
+  <p class="p-breadcrumb"><a href="../index.html">← All projects</a></p>
   <h1 class="p-title">Autonomous Gradient-Climbing Ground Vehicle With Obstacle Avoidance</h1>
-  <div class="p-tags"><span class="chip">Embedded Systems & Ground Robotics</span><span class="chip">VI Semester</span></div>
-  <p class="p-overview">Vehicles that can climb steep gradients under controlled speed while autonomously avoiding obstacles have applications in search-and-rescue, military reconnaissance, planetary exploration and industrial automation. This project designed and implemented such a ground vehicle end-to-end, from mechanical drivetrain to embedded obstacle-avoidance control.</p>
+  <div class="p-tags"><span class="chip accent">Embedded Systems & Ground Robotics</span><span class="chip">VI Semester</span></div>
+  <p class="p-lede">Vehicles that can climb steep gradients under controlled speed while autonomously avoiding obstacles have applications in search-and-rescue, military reconnaissance, planetary exploration and industrial automation. This project designed and implemented such a ground vehicle end-to-end, from mechanical drivetrain to embedded obstacle-avoidance control.</p>
 </section>
 
-<div class="wrap" style="padding:0;">
-<div class="instrument-strip">
-  <div><label>Course / Track</label><strong>Aircraft Systems & Instrumentation — Experiential Learning</strong></div>
-  <div><label>Period</label><strong>Jan 2025 – May 2025</strong></div>
-  <div><label>Semester</label><strong>VI Semester</strong></div>
-  <div><label>Institution</label><strong>Department of Aerospace Engineering, RV College of Engineering</strong></div>
-</div>
+<div class="fact-strip">
+  <div><label>When</label><strong>Jan 2025 – May 2025</strong></div>
+  <div><label>Where in my degree</label><strong>VI Semester</strong></div>
+  <div><label>Who ran it</label><strong>Department of Aerospace Engineering, RV College of Engineering</strong></div>
 </div>
 
 <section>
-<div class="two-col">
-  <div>
-    <div class="section-head"><span class="section-eyebrow">01</span><h2>Objectives</h2></div>
-    <ul class="numlist"><li>Climb a 45-degree gradient at a controlled speed of 20 km/h</li><li>Stop precisely at any point on the gradient on command</li><li>Autonomously detect and avoid obstacles using an infrared (IR) laser sensor</li><li>Integrate mechanical, electrical and software subsystems into a stable, safe platform</li></ul>
+  <div class="section-head"><span class="section-eyebrow">Photos &amp; Data</span><h2>Project Gallery</h2></div>
+  <div class="gallery wide"><figure><img src="../images/gradient-climbing-rover/01-simulink-model.jpg" alt="Simulink model of the vehicle's dynamics used to validate the control approach before building hardware." onclick="openLightbox('../images/gradient-climbing-rover/01-simulink-model.jpg', 'Simulink model of the vehicle\'s dynamics used to validate the control approach before building hardware.')"><figcaption>Simulink model of the vehicle's dynamics used to validate the control approach before building hardware.</figcaption></figure><figure><img src="../images/gradient-climbing-rover/02-hand-sketch.jpg" alt="An early hand-drawn concept sketch of the vehicle and its control-system layout." onclick="openLightbox('../images/gradient-climbing-rover/02-hand-sketch.jpg', 'An early hand-drawn concept sketch of the vehicle and its control-system layout.')"><figcaption>An early hand-drawn concept sketch of the vehicle and its control-system layout.</figcaption></figure><figure><img src="../images/gradient-climbing-rover/03-blocks-and-variables.jpg" alt="Blocks and variables used in the vehicle dynamics, motor and braking models." onclick="openLightbox('../images/gradient-climbing-rover/03-blocks-and-variables.jpg', 'Blocks and variables used in the vehicle dynamics, motor and braking models.')"><figcaption>Blocks and variables used in the vehicle dynamics, motor and braking models.</figcaption></figure><figure><img src="../images/gradient-climbing-rover/04-velocity-position-chart.jpg" alt="Simulated velocity and position over time as the vehicle climbs the gradient and brakes." onclick="openLightbox('../images/gradient-climbing-rover/04-velocity-position-chart.jpg', 'Simulated velocity and position over time as the vehicle climbs the gradient and brakes.')"><figcaption>Simulated velocity and position over time as the vehicle climbs the gradient and brakes.</figcaption></figure><figure><img src="../images/gradient-climbing-rover/05-materials-table.jpg" alt="Component materials selected for the chassis, wheels, gears and fasteners." onclick="openLightbox('../images/gradient-climbing-rover/05-materials-table.jpg', 'Component materials selected for the chassis, wheels, gears and fasteners.')"><figcaption>Component materials selected for the chassis, wheels, gears and fasteners.</figcaption></figure><figure><img src="../images/gradient-climbing-rover/06-vehicle-dynamics-model.jpg" alt="The vehicle dynamics model: forces, torques and the governing equations of motion." onclick="openLightbox('../images/gradient-climbing-rover/06-vehicle-dynamics-model.jpg', 'The vehicle dynamics model: forces, torques and the governing equations of motion.')"><figcaption>The vehicle dynamics model: forces, torques and the governing equations of motion.</figcaption></figure><figure><img src="../images/gradient-climbing-rover/07-vehicle-dynamics-equations.jpg" alt="Force-balance equations used to size the drivetrain for a 45-degree climb." onclick="openLightbox('../images/gradient-climbing-rover/07-vehicle-dynamics-equations.jpg', 'Force-balance equations used to size the drivetrain for a 45-degree climb.')"><figcaption>Force-balance equations used to size the drivetrain for a 45-degree climb.</figcaption></figure><figure><img src="../images/gradient-climbing-rover/08-motor-model-equations.jpg" alt="The DC motor model: electrical and mechanical equations used to size the drive motor." onclick="openLightbox('../images/gradient-climbing-rover/08-motor-model-equations.jpg', 'The DC motor model: electrical and mechanical equations used to size the drive motor.')"><figcaption>The DC motor model: electrical and mechanical equations used to size the drive motor.</figcaption></figure><figure><img src="../images/gradient-climbing-rover/09-braking-model-equations.jpg" alt="The braking-system logic: torque is applied the instant the IR sensor detects an obstacle." onclick="openLightbox('../images/gradient-climbing-rover/09-braking-model-equations.jpg', 'The braking-system logic: torque is applied the instant the IR sensor detects an obstacle.')"><figcaption>The braking-system logic: torque is applied the instant the IR sensor detects an obstacle.</figcaption></figure><figure><img src="../images/gradient-climbing-rover/10-pid-speed-control.jpg" alt="The PID speed-control law used to hold the vehicle at a steady 20 km/h on the incline." onclick="openLightbox('../images/gradient-climbing-rover/10-pid-speed-control.jpg', 'The PID speed-control law used to hold the vehicle at a steady 20 km/h on the incline.')"><figcaption>The PID speed-control law used to hold the vehicle at a steady 20 km/h on the incline.</figcaption></figure></div>
+</section>
 
-    <div class="section-head"><span class="section-eyebrow">02</span><h2>Approach &amp; Methodology</h2></div>
-    <ul class="bullets"><li>Specified drivetrain requirements: high-friction/silicone-coated tread, 10-15 cm wheel diameter, high-torque 12V/30W DC brushed motor with 10:1-20:1 gear reduction sized against the incline torque equation</li><li>Designed a lightweight aluminium-alloy/carbon-fibre chassis with low centre of gravity and adequate ground clearance for stability on steep grades</li><li>Sized an electromagnetic braking system for precise stop-at-any-point control</li><li>Integrated an IR laser sensor with a microcontroller for real-time obstacle detection and avoidance logic</li><li>Delivered both a simulation/modeling layer (Part A) and a physical hardware implementation (Part B) of the full system</li></ul>
-  </div>
+<section>
+  <div class="section-head"><span class="section-eyebrow">The problem</span><h2>Why this project exists</h2></div>
+  <div class="prose"><p>Search-and-rescue robots, planetary rovers and reconnaissance vehicles all share the same core problem: moving reliably and safely on steep, unpredictable terrain. A vehicle that can prove it can climb 45 degrees at a controlled speed and stop precisely on demand demonstrates the fundamentals that all of those bigger applications depend on.</p></div>
+</section>
 
-  <div class="sidepanel">
-    <h3>Tools &amp; Systems</h3>
+<section>
+  <div class="section-head"><span class="section-eyebrow">The goal</span><h2>What I set out to do</h2></div>
+  <ul class="goal-list"><li>Climb a 45-degree gradient at a controlled speed of 20 km/h</li><li>Stop precisely at any point on the gradient on command</li><li>Autonomously detect and avoid obstacles using an infrared (IR) laser sensor</li><li>Integrate mechanical, electrical and software subsystems into a stable, safe platform</li></ul>
+</section>
+
+<section>
+  <div class="section-head"><span class="section-eyebrow">Step by step</span><h2>How I actually built it</h2></div>
+  <ol class="stepnum"><li>Specified drivetrain requirements: high-friction/silicone-coated tread, 10-15 cm wheel diameter, high-torque 12V/30W DC brushed motor with 10:1-20:1 gear reduction sized against the incline torque equation</li><li>Designed a lightweight aluminium-alloy/carbon-fibre chassis with low centre of gravity and adequate ground clearance for stability on steep grades</li><li>Sized an electromagnetic braking system for precise stop-at-any-point control</li><li>Integrated an IR laser sensor with a microcontroller for real-time obstacle detection and avoidance logic</li><li>Delivered both a simulation/modeling layer (Part A) and a physical hardware implementation (Part B) of the full system</li></ol>
+</section>
+
+<section>
+  <div class="section-head"><span class="section-eyebrow">The result</span><h2>What I found</h2></div>
+  <ul class="outcome-list"><li class="outcome-item">A functioning rover validated in both simulation and physical hardware capable of climbing a 45-degree incline at controlled speed</li><li class="outcome-item">Reliable real-time obstacle detection and avoidance using IR sensing</li><li class="outcome-item">A documented mechanical + embedded design applicable to search-and-rescue and reconnaissance-style platforms</li></ul>
+</section>
+
+<section>
+  <div class="pullquote">The mechanical sizing (motor torque, gear ratio, braking force) had to be revisited twice after the first hardware build didn't match the simulation — a reminder that a model is only as good as the friction and weight assumptions that go into it.</div>
+</section>
+
+<section>
+  <div class="section-head"><span class="section-eyebrow">Behind the scenes</span><h2>My role &amp; what I used</h2></div>
+  <div class="role-card">
+    <h3>What I personally did</h3>
+    <p>Led the mechanical drivetrain sizing (motor, gearing, braking) and integrated the IR-based obstacle-avoidance logic with the embedded control system.</p>
+    <h3 style="margin-top:20px;">Tools &amp; systems</h3>
     <div class="tool-tags"><span>Microcontroller / embedded C</span><span>DC motor control & gear-reduction sizing</span><span>IR sensing</span><span>Mechanical chassis & drivetrain design</span></div>
-    <h3>My Role</h3>
-    <p class="role-text">Led the mechanical drivetrain sizing (motor, gearing, braking) and integrated the IR-based obstacle-avoidance logic with the embedded control system.</p>
-    <h3>Outcomes</h3>
-    <div class="outcome-item">A functioning rover validated in both simulation and physical hardware capable of climbing a 45-degree incline at controlled speed</div><div class="outcome-item">Reliable real-time obstacle detection and avoidance using IR sensing</div><div class="outcome-item">A documented mechanical + embedded design applicable to search-and-rescue and reconnaissance-style platforms</div>
   </div>
-</div>
 </section>
 
 <div class="nav-cta">
   <a href="flight-warning-alert-system.html">← Flight Warning and Alert System</a>
-  <a href="../index.html" style="color:var(--amber);">Index</a>
-  <a href="smart-traffic-drone-ai.html">Smart Traffic Management System Using ... →</a>
+  <a href="../index.html" class="home-link">All projects</a>
+  <a href="smart-traffic-drone-ai.html">Smart Traffic Management System Usin... →</a>
 </div>
 </div>
-<footer>likhitrs123@gmail.com &nbsp;·&nbsp; Bengaluru, Karnataka &nbsp;·&nbsp; Department of Aerospace Engineering, RV College of Engineering</footer>
+<footer>likhitrs123@gmail.com &nbsp;·&nbsp; Bengaluru, Karnataka &nbsp;·&nbsp; RV College of Engineering, Department of Aerospace Engineering</footer>
+<div class="lightbox" id="lightbox" onclick="this.classList.remove('active')">
+  <img id="lightbox-img" src="" alt="">
+  <div class="lb-cap" id="lightbox-cap"></div>
+</div>
+<script>
+function openLightbox(src, cap){
+  document.getElementById('lightbox-img').src = src;
+  document.getElementById('lightbox-cap').textContent = cap;
+  document.getElementById('lightbox').classList.add('active');
+}
+</script>
 </body></html>

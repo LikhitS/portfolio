@@ -2,56 +2,83 @@
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>In-Flight Water Quality Monitoring System — Likhit R. Shetteppanavar</title>
+<meta name="description" content="In-Flight Water Quality Monitoring System — Likhit R. Shetteppanavar">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 </head><body><div class="topbar"><div class="topbar-inner">
-<a class="home" href="../index.html">LIKHIT R. SHETTEPPANAVAR <span>// PORTFOLIO</span></a>
-<div class="tb-tag">AEROSPACE ENGINEERING <b>·</b> UAV SYSTEMS <b>·</b> RVCE</div>
+<a class="home" href="../index.html">LIKHIT R. SHETTEPPANAVAR <span>· Project Field Notes</span></a>
+<div class="tb-tag">Undergraduate Aerospace Engineering, RVCE</div>
 </div></div>
 <div class="wrap">
 <section class="p-hero" style="border-top:none;">
-  <p class="p-breadcrumb"><a href="../index.html">← Project Index</a> &nbsp;/&nbsp; Sustainable & Interdisciplinary Systems</p>
+  <p class="p-breadcrumb"><a href="../index.html">← All projects</a></p>
   <h1 class="p-title">In-Flight Water Quality Monitoring System</h1>
-  <div class="p-tags"><span class="chip">Sustainable & Interdisciplinary Systems</span><span class="chip">VI Semester</span></div>
-  <p class="p-overview">Aircraft drinking-water safety traditionally relies on periodic manual testing, which cannot catch contamination in real time. This project proposed an IoT-based in-flight water-quality monitoring system for continuous compliance with aviation regulatory standards.</p>
+  <div class="p-tags"><span class="chip accent">Sustainable & Interdisciplinary Systems</span><span class="chip">VI Semester</span></div>
+  <p class="p-lede">Aircraft drinking-water safety traditionally relies on periodic manual testing, which cannot catch contamination in real time. This project proposed an IoT-based in-flight water-quality monitoring system for continuous compliance with aviation regulatory standards.</p>
 </section>
 
-<div class="wrap" style="padding:0;">
-<div class="instrument-strip">
-  <div><label>Course / Track</label><strong>Experiential Learning — SDG 6 (Clean Water)</strong></div>
-  <div><label>Period</label><strong>Jan 2025 – May 2025</strong></div>
-  <div><label>Semester</label><strong>VI Semester</strong></div>
-  <div><label>Institution</label><strong>RV College of Engineering</strong></div>
-</div>
+<div class="fact-strip">
+  <div><label>When</label><strong>Jan 2025 – May 2025</strong></div>
+  <div><label>Where in my degree</label><strong>VI Semester</strong></div>
+  <div><label>Who ran it</label><strong>RV College of Engineering</strong></div>
 </div>
 
 <section>
-<div class="two-col">
-  <div>
-    <div class="section-head"><span class="section-eyebrow">01</span><h2>Objectives</h2></div>
-    <ul class="numlist"><li>Develop an IoT-based system for real-time in-flight water-quality monitoring</li><li>Track key parameters: temperature, pH, chlorine level, turbidity, electrical conductivity</li><li>Support compliance with FAA/EASA aviation water-safety regulations</li></ul>
+  <div class="section-head"><span class="section-eyebrow">Photos &amp; Data</span><h2>Project Gallery</h2></div>
+  <div class="gallery wide"><figure><img src="../images/inflight-water-quality/01-system-concept.jpg" alt="The concept for continuous, connected water-quality monitoring, from sensors through to analytics." onclick="openLightbox('../images/inflight-water-quality/01-system-concept.jpg', 'The concept for continuous, connected water-quality monitoring, from sensors through to analytics.')"><figcaption>The concept for continuous, connected water-quality monitoring, from sensors through to analytics.</figcaption></figure><figure><img src="../images/inflight-water-quality/02-sensor-wiring.jpg" alt="The sensor and microcontroller wiring used for continuous parameter logging." onclick="openLightbox('../images/inflight-water-quality/02-sensor-wiring.jpg', 'The sensor and microcontroller wiring used for continuous parameter logging.')"><figcaption>The sensor and microcontroller wiring used for continuous parameter logging.</figcaption></figure><figure><img src="../images/inflight-water-quality/03-test-setup.jpg" alt="The physical sensor probe set up for water-sample testing." onclick="openLightbox('../images/inflight-water-quality/03-test-setup.jpg', 'The physical sensor probe set up for water-sample testing.')"><figcaption>The physical sensor probe set up for water-sample testing.</figcaption></figure></div>
+</section>
 
-    <div class="section-head"><span class="section-eyebrow">02</span><h2>Approach &amp; Methodology</h2></div>
-    <ul class="bullets"><li>Selected sensor parameters (temperature, pH, chlorine, turbidity, EC) relevant to aviation water-safety standards</li><li>Defined a continuous IoT-based monitoring and analytics architecture to replace periodic manual sampling</li><li>Assessed contamination-detection scenarios against FAA/EASA compliance requirements</li></ul>
-  </div>
+<section>
+  <div class="section-head"><span class="section-eyebrow">The problem</span><h2>Why this project exists</h2></div>
+  <div class="prose"><p>Aircraft water systems are currently checked periodically, not continuously — which means contamination can go undetected between checks. A real-time system closes that gap and could meaningfully reduce passenger health risk on long flights.</p></div>
+</section>
 
-  <div class="sidepanel">
-    <h3>Tools &amp; Systems</h3>
+<section>
+  <div class="section-head"><span class="section-eyebrow">The goal</span><h2>What I set out to do</h2></div>
+  <ul class="goal-list"><li>Develop an IoT-based system for real-time in-flight water-quality monitoring</li><li>Track key parameters: temperature, pH, chlorine level, turbidity, electrical conductivity</li><li>Support compliance with FAA/EASA aviation water-safety regulations</li></ul>
+</section>
+
+<section>
+  <div class="section-head"><span class="section-eyebrow">Step by step</span><h2>How I actually built it</h2></div>
+  <ol class="stepnum"><li>Selected sensor parameters (temperature, pH, chlorine, turbidity, EC) relevant to aviation water-safety standards</li><li>Defined a continuous IoT-based monitoring and analytics architecture to replace periodic manual sampling</li><li>Assessed contamination-detection scenarios against FAA/EASA compliance requirements</li></ol>
+</section>
+
+<section>
+  <div class="section-head"><span class="section-eyebrow">The result</span><h2>What I found</h2></div>
+  <ul class="outcome-list"><li class="outcome-item">A real-time monitoring concept designed for continuous aviation water-safety compliance</li><li class="outcome-item">A documented sensor and analytics architecture replacing outdated periodic testing</li></ul>
+</section>
+
+<section>
+  <div class="pullquote">Working through FAA/EASA water-safety requirements as design constraints (rather than an afterthought) reshaped which sensors we prioritized — regulatory compliance turned out to be a design input, not a checkbox at the end.</div>
+</section>
+
+<section>
+  <div class="section-head"><span class="section-eyebrow">Behind the scenes</span><h2>My role &amp; what I used</h2></div>
+  <div class="role-card">
+    <h3>What I personally did</h3>
+    <p>Contributed to sensor-parameter selection and the system-architecture definition for continuous monitoring.</p>
+    <h3 style="margin-top:20px;">Tools &amp; systems</h3>
     <div class="tool-tags"><span>IoT sensors</span><span>Real-time monitoring & data analytics</span></div>
-    <h3>My Role</h3>
-    <p class="role-text">Contributed to sensor-parameter selection and the system-architecture definition for continuous monitoring.</p>
-    <h3>Outcomes</h3>
-    <div class="outcome-item">A real-time monitoring concept designed for continuous aviation water-safety compliance</div><div class="outcome-item">A documented sensor and analytics architecture replacing outdated periodic testing</div>
   </div>
-</div>
 </section>
 
 <div class="nav-cta">
-  <a href="smart-traffic-drone-ai.html">← Smart Traffic Management System Using ...</a>
-  <a href="../index.html" style="color:var(--amber);">Index</a>
-  <a href="cryogenics-lab-design.html">Cryogenics Laboratory Design — 12-Expe... →</a>
+  <a href="smart-traffic-drone-ai.html">← Smart Traffic Management System Usin...</a>
+  <a href="../index.html" class="home-link">All projects</a>
+  <a href="cryogenics-lab-design.html">Cryogenics Laboratory Design — 12-Ex... →</a>
 </div>
 </div>
-<footer>likhitrs123@gmail.com &nbsp;·&nbsp; Bengaluru, Karnataka &nbsp;·&nbsp; Department of Aerospace Engineering, RV College of Engineering</footer>
+<footer>likhitrs123@gmail.com &nbsp;·&nbsp; Bengaluru, Karnataka &nbsp;·&nbsp; RV College of Engineering, Department of Aerospace Engineering</footer>
+<div class="lightbox" id="lightbox" onclick="this.classList.remove('active')">
+  <img id="lightbox-img" src="" alt="">
+  <div class="lb-cap" id="lightbox-cap"></div>
+</div>
+<script>
+function openLightbox(src, cap){
+  document.getElementById('lightbox-img').src = src;
+  document.getElementById('lightbox-cap').textContent = cap;
+  document.getElementById('lightbox').classList.add('active');
+}
+</script>
 </body></html>

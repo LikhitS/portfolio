@@ -2,56 +2,83 @@
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Design & Development of an Air Traffic Control Radar Simulation — Likhit R. Shetteppanavar</title>
+<meta name="description" content="Design & Development of an Air Traffic Control Radar Simulation — Likhit R. Shetteppanavar">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 </head><body><div class="topbar"><div class="topbar-inner">
-<a class="home" href="../index.html">LIKHIT R. SHETTEPPANAVAR <span>// PORTFOLIO</span></a>
-<div class="tb-tag">AEROSPACE ENGINEERING <b>·</b> UAV SYSTEMS <b>·</b> RVCE</div>
+<a class="home" href="../index.html">LIKHIT R. SHETTEPPANAVAR <span>· Project Field Notes</span></a>
+<div class="tb-tag">Undergraduate Aerospace Engineering, RVCE</div>
 </div></div>
 <div class="wrap">
 <section class="p-hero" style="border-top:none;">
-  <p class="p-breadcrumb"><a href="../index.html">← Project Index</a> &nbsp;/&nbsp; Avionics & Flight Systems</p>
+  <p class="p-breadcrumb"><a href="../index.html">← All projects</a></p>
   <h1 class="p-title">Design & Development of an Air Traffic Control Radar Simulation</h1>
-  <div class="p-tags"><span class="chip">Avionics & Flight Systems</span><span class="chip">VI Semester</span></div>
-  <p class="p-overview">Most publicly available ATC games are simplified 'draw a path to the runway' experiences, and complex simulators typically limit users to a handful of fixed airports. This project builds an ATC radar simulator that procedurally generates a new airport and runway layout for every session, and requires the player to issue and manage real controller-style commands under dynamic scenarios such as weather, runway closures and go-arounds.</p>
+  <div class="p-tags"><span class="chip accent">Avionics & Flight Systems</span><span class="chip">VI Semester</span></div>
+  <p class="p-lede">Most publicly available ATC games are simplified 'draw a path to the runway' experiences, and complex simulators typically limit users to a handful of fixed airports. This project builds an ATC radar simulator that procedurally generates a new airport and runway layout for every session, and requires the player to issue and manage real controller-style commands under dynamic scenarios such as weather, runway closures and go-arounds.</p>
 </section>
 
-<div class="wrap" style="padding:0;">
-<div class="instrument-strip">
-  <div><label>Course / Track</label><strong>Avionics Lab — Semester End Evaluation (SEE) Project</strong></div>
-  <div><label>Period</label><strong>Jan 2025 – May 2025</strong></div>
-  <div><label>Semester</label><strong>VI Semester</strong></div>
-  <div><label>Institution</label><strong>Department of Aerospace Engineering, RV College of Engineering</strong></div>
-</div>
+<div class="fact-strip">
+  <div><label>When</label><strong>Jan 2025 – May 2025</strong></div>
+  <div><label>Where in my degree</label><strong>VI Semester</strong></div>
+  <div><label>Who ran it</label><strong>Department of Aerospace Engineering, RV College of Engineering</strong></div>
 </div>
 
 <section>
-<div class="two-col">
-  <div>
-    <div class="section-head"><span class="section-eyebrow">01</span><h2>Objectives</h2></div>
-    <ul class="numlist"><li>Simulate real-world tower ATC radar operations with live flight tracking and radar-sweep visualization</li><li>Implement command-based control of arrivals and departures rather than simplified path drawing</li><li>Procedurally generate varied, non-repeating airport and runway layouts per session</li><li>Introduce dynamic scenarios: runway closures, weather events, and go-arounds</li></ul>
+  <div class="section-head"><span class="section-eyebrow">Photos &amp; Data</span><h2>Project Gallery</h2></div>
+  <div class="gallery wide"><figure><img src="../images/atc-radar-simulation/01-hardware-block-diagram.jpg" alt="Hardware and software block diagram for the simulator, from sensors through to the radar display." onclick="openLightbox('../images/atc-radar-simulation/01-hardware-block-diagram.jpg', 'Hardware and software block diagram for the simulator, from sensors through to the radar display.')"><figcaption>Hardware and software block diagram for the simulator, from sensors through to the radar display.</figcaption></figure><figure><img src="../images/atc-radar-simulation/02-software-architecture.jpg" alt="Software architecture: aircraft models, controller inputs, and the visualization pipeline." onclick="openLightbox('../images/atc-radar-simulation/02-software-architecture.jpg', 'Software architecture: aircraft models, controller inputs, and the visualization pipeline.')"><figcaption>Software architecture: aircraft models, controller inputs, and the visualization pipeline.</figcaption></figure><figure><img src="../images/atc-radar-simulation/03-radar-screen-1.jpg" alt="The live radar scope, tracking simulated aircraft as they move through controlled airspace." onclick="openLightbox('../images/atc-radar-simulation/03-radar-screen-1.jpg', 'The live radar scope, tracking simulated aircraft as they move through controlled airspace.')"><figcaption>The live radar scope, tracking simulated aircraft as they move through controlled airspace.</figcaption></figure><figure><img src="../images/atc-radar-simulation/04-radar-screen-2.jpg" alt="A second radar view showing aircraft selection and command-issuing in progress." onclick="openLightbox('../images/atc-radar-simulation/04-radar-screen-2.jpg', 'A second radar view showing aircraft selection and command-issuing in progress.')"><figcaption>A second radar view showing aircraft selection and command-issuing in progress.</figcaption></figure><figure><img src="../images/atc-radar-simulation/05-start-screen.jpg" alt="The simulator's start screen." onclick="openLightbox('../images/atc-radar-simulation/05-start-screen.jpg', 'The simulator\'s start screen.')"><figcaption>The simulator's start screen.</figcaption></figure><figure><img src="../images/atc-radar-simulation/06-aircraft-count-chart.jpg" alt="Aircraft count in the airspace over the length of a simulated session." onclick="openLightbox('../images/atc-radar-simulation/06-aircraft-count-chart.jpg', 'Aircraft count in the airspace over the length of a simulated session.')"><figcaption>Aircraft count in the airspace over the length of a simulated session.</figcaption></figure></div>
+</section>
 
-    <div class="section-head"><span class="section-eyebrow">02</span><h2>Approach &amp; Methodology</h2></div>
-    <ul class="bullets"><li>Structured the simulator into dedicated Python modules: main control loop, graphics/rendering, aircraft & object classes, flight generation, map/airport generation, weather simulation, and command handling/execution</li><li>Used Perlin-noise-based procedural generation for varied terrain and airport layouts on every run</li><li>Implemented a command-handling and execution engine to process controller-style verbal commands for arrivals, departures, holds and go-arounds</li><li>Added dynamic in-simulation events (runway closures, weather) that alter available approach/departure options in real time</li><li>Built real-time radar-sweep visualization and live flight-position tracking on the simulated scope</li></ul>
-  </div>
+<section>
+  <div class="section-head"><span class="section-eyebrow">The problem</span><h2>Why this project exists</h2></div>
+  <div class="prose"><p>Most publicly available ATC games are shallow — draw a line to a runway and you're done. Real controllers manage constantly shifting airport layouts, weather, and emergencies using structured phraseology. Building a simulator that respects that complexity is a genuinely useful way to actually practice the skill, not just its cartoon version.</p></div>
+</section>
 
-  <div class="sidepanel">
-    <h3>Tools &amp; Systems</h3>
+<section>
+  <div class="section-head"><span class="section-eyebrow">The goal</span><h2>What I set out to do</h2></div>
+  <ul class="goal-list"><li>Simulate real-world tower ATC radar operations with live flight tracking and radar-sweep visualization</li><li>Implement command-based control of arrivals and departures rather than simplified path drawing</li><li>Procedurally generate varied, non-repeating airport and runway layouts per session</li><li>Introduce dynamic scenarios: runway closures, weather events, and go-arounds</li></ul>
+</section>
+
+<section>
+  <div class="section-head"><span class="section-eyebrow">Step by step</span><h2>How I actually built it</h2></div>
+  <ol class="stepnum"><li>Structured the simulator into dedicated Python modules: main control loop, graphics/rendering, aircraft & object classes, flight generation, map/airport generation, weather simulation, and command handling/execution</li><li>Used Perlin-noise-based procedural generation for varied terrain and airport layouts on every run</li><li>Implemented a command-handling and execution engine to process controller-style verbal commands for arrivals, departures, holds and go-arounds</li><li>Added dynamic in-simulation events (runway closures, weather) that alter available approach/departure options in real time</li><li>Built real-time radar-sweep visualization and live flight-position tracking on the simulated scope</li></ol>
+</section>
+
+<section>
+  <div class="section-head"><span class="section-eyebrow">The result</span><h2>What I found</h2></div>
+  <ul class="outcome-list"><li class="outcome-item">A fully playable, replayable ATC simulator with non-repeating airport layouts each session</li><li class="outcome-item">Dynamic scenario handling (weather, closures, go-arounds) not present in comparable existing ATC games</li><li class="outcome-item">A command-execution model that mirrors real controller phraseology and workflow rather than simplified path drawing</li></ul>
+</section>
+
+<section>
+  <div class="pullquote">Procedural generation is deceptively hard to get right — it's easy to generate an airport layout that's technically random but practically unusable (runways that cross badly, taxiways that dead-end). I spent more time tuning the generation constraints than writing the original renderer.</div>
+</section>
+
+<section>
+  <div class="section-head"><span class="section-eyebrow">Behind the scenes</span><h2>My role &amp; what I used</h2></div>
+  <div class="role-card">
+    <h3>What I personally did</h3>
+    <p>Co-architected the simulator's module structure and led development of the procedural airport/runway generation and radar visualization components.</p>
+    <h3 style="margin-top:20px;">Tools &amp; systems</h3>
     <div class="tool-tags"><span>Python</span><span>Procedural generation (Perlin noise)</span><span>Real-time simulation & 2D graphics rendering</span></div>
-    <h3>My Role</h3>
-    <p class="role-text">Co-architected the simulator's module structure and led development of the procedural airport/runway generation and radar visualization components.</p>
-    <h3>Outcomes</h3>
-    <div class="outcome-item">A fully playable, replayable ATC simulator with non-repeating airport layouts each session</div><div class="outcome-item">Dynamic scenario handling (weather, closures, go-arounds) not present in comparable existing ATC games</div><div class="outcome-item">A command-execution model that mirrors real controller phraseology and workflow rather than simplified path drawing</div>
   </div>
-</div>
 </section>
 
 <div class="nav-cta">
-  <a href="drone-geospatial-mapping.html">← Drone-Based Geospatial Mapping System ...</a>
-  <a href="../index.html" style="color:var(--amber);">Index</a>
+  <a href="drone-geospatial-mapping.html">← Drone-Based Geospatial Mapping Syste...</a>
+  <a href="../index.html" class="home-link">All projects</a>
   <a href="flight-warning-alert-system.html">Flight Warning and Alert System →</a>
 </div>
 </div>
-<footer>likhitrs123@gmail.com &nbsp;·&nbsp; Bengaluru, Karnataka &nbsp;·&nbsp; Department of Aerospace Engineering, RV College of Engineering</footer>
+<footer>likhitrs123@gmail.com &nbsp;·&nbsp; Bengaluru, Karnataka &nbsp;·&nbsp; RV College of Engineering, Department of Aerospace Engineering</footer>
+<div class="lightbox" id="lightbox" onclick="this.classList.remove('active')">
+  <img id="lightbox-img" src="" alt="">
+  <div class="lb-cap" id="lightbox-cap"></div>
+</div>
+<script>
+function openLightbox(src, cap){
+  document.getElementById('lightbox-img').src = src;
+  document.getElementById('lightbox-cap').textContent = cap;
+  document.getElementById('lightbox').classList.add('active');
+}
+</script>
 </body></html>
